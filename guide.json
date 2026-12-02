@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "videos": [
+    {
+      "id": "part1",
+      "part": 1,
+      "title": "Start your day",
+      "subtitle": "Login, dashboard, runs, clock-in and reminders",
+      "url": "https://myutubeyt786-glitchh.github.io/bille-driver-guide/videos/part1.mp4",
+      "thumbnail": "https://myutubeyt786-glitchh.github.io/bille-driver-guide/videos/part1.jpg",
+      "seconds": 303
+    },
+    { "id": "part2", "part": 2, "title": "The menu", "subtitle": "My Trips, fuel, mechanical issues, incidents, inbox and profile", "url": null, "thumbnail": null, "seconds": null },
+    { "id": "part3", "part": 3, "title": "Navigation", "subtitle": "Driving your trip with turn-by-turn directions", "url": null, "thumbnail": null, "seconds": null },
+    { "id": "part4", "part": 4, "title": "More", "subtitle": "Notifications, settings and other tools", "url": null, "thumbnail": null, "seconds": null }
+  ]
+}
