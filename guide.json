@@ -13,37 +13,49 @@
       "subtitle_so": "Gelitaanka, dashboard-ka, wareegyada, galitaanka shaqada iyo xasuusinta"
     },
     {
-      "id": "part2",
+      "id": "clock",
       "part": 2,
-      "title": "The menu",
-      "subtitle": "My Trips, fuel, mechanical issues, incidents, inbox and profile",
+      "title": "Clock in & clock out",
+      "subtitle": "Clock in at the yard, clock out after your last trip, morning and afternoon",
+      "url": "https://myutubeyt786-glitchh.github.io/bille-driver-guide/videos/clock.mp4",
+      "thumbnail": "https://myutubeyt786-glitchh.github.io/bille-driver-guide/videos/clock.jpg",
+      "seconds": 161
+    },
+    {
+      "id": "part2",
+      "part": 3,
+      "title": "Your trips",
+      "subtitle": "My Trips, field trips and trip history",
       "url": null,
       "thumbnail": null,
-      "seconds": null,
-      "title_so": "Menu-ga",
-      "subtitle_so": "Safarradayda, shidaalka, cilladaha baabuurka, shilalka, fariimaha iyo profile-ka"
+      "seconds": null
     },
     {
       "id": "part3",
-      "part": 3,
-      "title": "Navigation",
-      "subtitle": "Driving your trip with turn-by-turn directions",
+      "part": 4,
+      "title": "Reports & inbox",
+      "subtitle": "Fuel, repairs, incidents, inbox and profile",
       "url": null,
       "thumbnail": null,
-      "seconds": null,
-      "title_so": "Hagitaanka",
-      "subtitle_so": "Kaxaynta safarkaaga adoo raacaya tilmaamaha jidka"
+      "seconds": null
     },
     {
       "id": "part4",
-      "part": 4,
-      "title": "More",
+      "part": 5,
+      "title": "Navigation",
+      "subtitle": "Driving a trip with turn-by-turn directions",
+      "url": null,
+      "thumbnail": null,
+      "seconds": null
+    },
+    {
+      "id": "part5",
+      "part": 6,
+      "title": "Settings",
       "subtitle": "Notifications, settings and other tools",
       "url": null,
       "thumbnail": null,
-      "seconds": null,
-      "title_so": "Wax kale",
-      "subtitle_so": "Ogeysiisyada, dejimaha iyo qalabka kale"
+      "seconds": null
     }
   ]
 }
